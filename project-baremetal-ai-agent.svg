@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, Menlo, monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#2E5A4E"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#F1EFE9"/>
+
+  <g transform="translate(-36 -42) scale(1.2)">
+  <g stroke="#2E5A4E" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M 402 235 L 658 188"/>
+    <path d="M 760 222 L 760 316"/>
+    <path d="M 658 360 L 402 275"/>
+  </g>
+
+  <g fill="#FFFFFF" stroke="#2E5A4E" stroke-width="2">
+    <rect x="210" y="208" width="180" height="84" rx="14"/>
+    <rect x="670" y="138" width="180" height="84" rx="14"/>
+    <rect x="670" y="318" width="180" height="84" rx="14"/>
+  </g>
+  <g font-size="30" text-anchor="middle" fill="#1C1B19">
+    <text x="300" y="260">LLM</text>
+    <text x="760" y="190">TOOL</text>
+    <text x="760" y="370">OBS</text>
+  </g>
+
+  <text x="300" y="458" font-size="17" fill="#6B6862">› streaming tokens</text>
+  <g fill="#C9C4B8">
+    <rect x="358" y="470" width="26" height="16" rx="4"/>
+    <rect x="396" y="470" width="60" height="16" rx="4"/>
+    <rect x="468" y="470" width="34" height="16" rx="4"/>
+    <rect x="578" y="470" width="22" height="16" rx="4"/>
+    <rect x="612" y="470" width="44" height="16" rx="4"/>
+    <rect x="668" y="470" width="30" height="16" rx="4"/>
+  </g>
+  <g fill="#2E5A4E">
+    <rect x="300" y="470" width="46" height="16" rx="4"/>
+    <rect x="514" y="470" width="52" height="16" rx="4"/>
+    <rect x="710" y="470" width="58" height="16" rx="4"/>
+  </g>
+
+  </g>
+</svg>

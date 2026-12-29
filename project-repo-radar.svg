@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, Menlo, monospace">
+  <defs>
+    <radialGradient id="sweep" gradientUnits="userSpaceOnUse" cx="760" cy="300" r="250">
+      <stop offset="0" stop-color="#2E5A4E" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2E5A4E" stop-opacity="0.03"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#F1EFE9"/>
+  <g transform="translate(20 38)">
+    <path d="M 760 300 L 583 123 A 250 250 0 0 1 837 62 Z" fill="url(#sweep)"/>
+    <g fill="none" stroke="#2E5A4E" stroke-width="2" stroke-opacity="0.55">
+      <circle cx="760" cy="300" r="70"/>
+      <circle cx="760" cy="300" r="130"/>
+      <circle cx="760" cy="300" r="190"/>
+      <circle cx="760" cy="300" r="250"/>
+    </g>
+    <path d="M 500 300 H 1020 M 760 40 V 560" stroke="#C9C4B8" stroke-width="1.5"/>
+    <g fill="#2E5A4E">
+      <circle cx="707" cy="227" r="9"/>
+      <circle cx="859" cy="232" r="9"/>
+      <circle cx="797" cy="347" r="9"/>
+      <circle cx="755" cy="450" r="9"/>
+      <circle cx="587" cy="459" r="9"/>
+    </g>
+    <circle cx="944" cy="378" r="11" fill="#8C3A32"/>
+    <circle cx="944" cy="378" r="21" fill="none" stroke="#8C3A32" stroke-opacity="0.5" stroke-width="2"/>
+  </g>
+  <rect x="150" y="272" width="250" height="132" rx="14" fill="#2E5A4E"/>
+  <text x="178" y="318" font-size="22" letter-spacing="1" fill="#D8E4DF">CODE TASTE</text>
+  <text x="178" y="372" font-size="40" font-weight="500" fill="#FAF9F6">92/100</text>
+</svg>

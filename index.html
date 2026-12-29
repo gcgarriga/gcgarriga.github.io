@@ -38,8 +38,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="image" href="profile.webp" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
 
     <script type="application/ld+json">
     {
@@ -116,7 +116,7 @@
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "KVLens",
-                "description": "A from-scratch PyTorch case study of KV-cache eviction strategies on Gemma 4.",
+                "description": "A from-scratch PyTorch study of KV-cache eviction on Gemma 4. Caches of equal size can behave very differently: what matters is which tokens you keep, not only how many.",
                 "codeRepository": "https://github.com/gcgarriga/KVLens",
                 "programmingLanguage": "Python",
                 "author": { "@id": "https://gcgarriga.github.io/#person" }
@@ -162,7 +162,7 @@
               "item": {
                 "@type": "SoftwareSourceCode",
                 "name": "model-cascade-playbook",
-                "description": "Practical case studies for designing model cascades — routing between small and large models on cost, confidence, and evaluation tradeoffs.",
+                "description": "When does routing between small and large models pay off? The break-even math, an offline evaluator, and a study where none of three cheap signals cleared the bar.",
                 "codeRepository": "https://github.com/gcgarriga/model-cascade-playbook",
                 "author": { "@id": "https://gcgarriga.github.io/#person" }
               }
@@ -188,11 +188,11 @@
 
     <nav class="nav" aria-label="Section navigation">
         <div class="nav-inner">
-            <span class="nav-logo">GG</span>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#ventures">Ventures</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#advisory">Advisory</a></li>
                 <li><a href="#speaking">Speaking</a></li>
             </ul>
         </div>
@@ -210,21 +210,21 @@
                 </div>
                 <div class="hero-info">
                     <h1 class="hero-name">Gemma Garriga</h1>
-                    <p class="hero-title">AI Research, engineering, and the work in between.</p>
+                    <p class="hero-title">AI research, engineering, and the work in between.</p>
+                    <div class="hero-links">
+                        <a href="https://www.linkedin.com/in/gemmagarriga/" target="_blank" rel="me noopener">LinkedIn ↗</a>
+                        <a href="https://github.com/gcgarriga" target="_blank" rel="me noopener">GitHub ↗</a>
+                        <a href="https://x.com/gcgarriga" target="_blank" rel="me noopener">X ↗</a>
+                        <a href="https://scholar.google.com/citations?user=kqj9DigAAAAJ" target="_blank" rel="me noopener">Scholar ↗</a>
+                    </div>
                 </div>
-            </div>
-            <div class="hero-links">
-                <a href="https://www.linkedin.com/in/gemmagarriga/" target="_blank" rel="me noopener">LinkedIn ↗</a>
-                <a href="https://github.com/gcgarriga" target="_blank" rel="me noopener">GitHub ↗</a>
-                <a href="https://x.com/gcgarriga" target="_blank" rel="me noopener">X ↗</a>
-                <a href="https://scholar.google.com/citations?user=kqj9DigAAAAJ" target="_blank" rel="me noopener">Scholar ↗</a>
             </div>
         </header>
 
         <section class="section" id="about">
             <h2 class="section-label">About</h2>
             <div class="section-content about-content">
-                <p>I lead Applied AI Research at <a href="https://github.com/about" target="_blank" rel="noopener">GitHub</a>, working on the AI coding systems behind GitHub Copilot.</p>
+                <p class="about-lead">I lead Applied AI Research at <a href="https://github.com/about" target="_blank" rel="noopener">GitHub</a>, working on the AI coding systems behind GitHub Copilot.</p>
                 <p>My team builds the foundations that make AI agents practical at scale: evaluation systems that catch quality regressions before they reach users and surface where agentic harnesses have room to hillclimb, multi-agent architectures that improve task completion while keeping token cost in check, and memory and context platforms that cut the ramp-up cost of every new session by helping GitHub Copilot understand developers, repositories, and workflows over time.</p>
                 <p>I work closely with engineers, researchers, and product teams to turn advances in AI into reliable products used by millions of developers.</p>
                 <p>Before GitHub, I worked in both industry and academia, building machine learning systems and teams at <a href="https://www.google.com/" target="_blank" rel="noopener">Google</a>, <a href="https://www.allianz.com/" target="_blank" rel="noopener">Allianz</a>, <a href="https://www.inria.fr/en" target="_blank" rel="noopener">INRIA</a>, <a href="https://www.hiit.fi/" target="_blank" rel="noopener">HIIT</a>, and <a href="https://www.aalto.fi/en" target="_blank" rel="noopener">Aalto University</a>.</p>
@@ -264,87 +264,68 @@
             <h2 class="section-label">Projects</h2>
             <div class="section-content">
 
-                <div class="tags-caption">Themes</div>
-                <div class="tags">
-                    <span class="tag">AI Agents</span>
-                    <span class="tag">Evals</span>
-                    <span class="tag">Post-training</span>
-                    <span class="tag">Model Systems</span>
-                    <span class="tag">AI Dev Workflows</span>
-                    <span class="tag">Interpretability</span>
+                <div class="tags" role="group" aria-label="Themes">
+                    <span>AI Agents</span>
+                    <span>Evals</span>
+                    <span>Post-training</span>
+                    <span>Model Systems</span>
+                    <span>AI Dev Workflows</span>
+                    <span>Interpretability</span>
                 </div>
 
                 <div class="project-grid">
 
                     <div class="project-card">
-                        <div class="project-thumb"><img src="project-kvlens.jpg" width="960" height="540" alt="KL Pareto across memory budgets, KVLens study result" loading="lazy" decoding="async"></div>
+                        <div class="project-thumb project-thumb-plot"><img src="project-kvlens.jpg" width="960" height="540" alt="KL Pareto across memory budgets, KVLens study result" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>KVLens</h3>
-                                <span class="project-category">Model Systems</span>
-                            </div>
-                            <p>A from-scratch PyTorch case study of KV-cache eviction strategies on Gemma 4.</p>
-                            <a href="https://github.com/gcgarriga/KVLens" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/KVLens ↗</a>
+                            <span class="project-category">Model Systems</span>
+                            <h3><a href="https://github.com/gcgarriga/KVLens" target="_blank" rel="noopener">KVLens <span aria-hidden="true">↗</span></a></h3>
+                            <p>A from-scratch PyTorch study of KV-cache eviction on Gemma 4. Caches of equal size can behave very differently: what matters is which tokens you keep, not only how many.</p>
                         </div>
                     </div>
 
                     <div class="project-card">
-                        <div class="project-thumb"><img src="project-baremetal-ai-agent.png" width="1200" height="675" alt="LLM, tool, and observation loop diagram for baremetal-ai-agent" loading="lazy" decoding="async"></div>
+                        <div class="project-thumb"><img src="project-baremetal-ai-agent.svg" width="1200" height="675" alt="LLM, tool, and observation loop diagram for baremetal-ai-agent" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>baremetal-ai-agent</h3>
-                                <span class="project-category">AI Agents</span>
-                            </div>
+                            <span class="project-category">AI Agents</span>
+                            <h3><a href="https://github.com/gcgarriga/baremetal-ai-agent" target="_blank" rel="noopener">baremetal-ai-agent <span aria-hidden="true">↗</span></a></h3>
                             <p>A tiny framework-free AI agent in Python. Raw LLM calls, tool use, streaming, trajectories, replay, and evals &mdash; nothing hidden behind a framework.</p>
-                            <a href="https://github.com/gcgarriga/baremetal-ai-agent" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/baremetal-ai-agent ↗</a>
                         </div>
                     </div>
 
                     <div class="project-card">
-                        <div class="project-thumb"><img src="project-repo-radar.png" width="1200" height="675" alt="Radar-chart visualization for repo-radar" loading="lazy" decoding="async"></div>
+                        <div class="project-thumb"><img src="project-repo-radar.svg" width="1200" height="675" alt="Radar-chart visualization for repo-radar" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>repo-radar</h3>
-                                <span class="project-category">Evals</span>
-                            </div>
+                            <span class="project-category">Evals</span>
+                            <h3><a href="https://github.com/gcgarriga/repo-radar" target="_blank" rel="noopener">repo-radar <span aria-hidden="true">↗</span></a></h3>
                             <p>Evidence-backed code taste reviews for repositories. A GitHub Copilot CLI skill and reviewer subagent that scores simplicity, architecture, usability, and newcomer understandability with cited evidence.</p>
-                            <a href="https://github.com/gcgarriga/repo-radar" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/repo-radar ↗</a>
                         </div>
                     </div>
 
                     <div class="project-card">
-                        <div class="project-thumb"><img src="project-gspec.png" width="1200" height="675" alt="SPEC.md checklist mockup for gspec" loading="lazy" decoding="async"></div>
+                        <div class="project-thumb"><img src="project-gspec.svg" width="1200" height="675" alt="SPEC.md checklist mockup for gspec" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>gspec</h3>
-                                <span class="project-category">AI Dev Workflows</span>
-                            </div>
+                            <span class="project-category">AI Dev Workflows</span>
+                            <h3><a href="https://github.com/gcgarriga/gspec" target="_blank" rel="noopener">gspec <span aria-hidden="true">↗</span></a></h3>
                             <p>A minimal spec-driven development skill for GitHub Copilot CLI.</p>
-                            <a href="https://github.com/gcgarriga/gspec" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/gspec ↗</a>
                         </div>
                     </div>
 
                     <div class="project-card">
                         <div class="project-thumb"><img src="project-model-cascade-playbook.svg" width="1200" height="675" alt="Model cascade routing diagram from three stages to an accepted response" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>model-cascade-playbook</h3>
-                                <span class="project-category">Model Systems</span>
-                            </div>
-                            <p>Practical case studies for designing model cascades &mdash; routing between small and large models on cost, confidence, and evaluation tradeoffs.</p>
-                            <a href="https://github.com/gcgarriga/model-cascade-playbook" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/model-cascade-playbook ↗</a>
+                            <span class="project-category">Model Systems</span>
+                            <h3><a href="https://github.com/gcgarriga/model-cascade-playbook" target="_blank" rel="noopener">model-cascade-playbook <span aria-hidden="true">↗</span></a></h3>
+                            <p>When does routing between small and large models pay off? The break-even math, an offline evaluator, and a study where none of three cheap signals cleared the bar.</p>
                         </div>
                     </div>
 
                     <div class="project-card">
                         <div class="project-thumb"><img src="project-butterfly-effect.jpg" width="960" height="540" alt="Generative visualization from the-butterfly-effect" loading="lazy" decoding="async"></div>
                         <div class="project-body">
-                            <div class="project-heading">
-                                <h3>the-butterfly-effect</h3>
-                                <span class="project-category">Interpretability</span>
-                            </div>
+                            <span class="project-category">Interpretability</span>
+                            <h3><a href="https://github.com/gcgarriga/the-butterfly-effect" target="_blank" rel="noopener">the-butterfly-effect <span aria-hidden="true">↗</span></a></h3>
                             <p>Abstract, luminous background images generated from the real internals of GPT-2 &mdash; weights, attention, activations, loss surface, and embedding geometry. 10 concepts, one CLI each, any size.</p>
-                            <a href="https://github.com/gcgarriga/the-butterfly-effect" target="_blank" rel="noopener" class="mono-link">github.com/gcgarriga/the-butterfly-effect ↗</a>
                         </div>
                     </div>
 
@@ -390,10 +371,9 @@
             </div>
         </section>
 
-        <section class="cta">
-            <h2>Let's talk if it's interesting.</h2>
+        <div class="cta">
             <a href="https://www.linkedin.com/in/gemmagarriga/" target="_blank" rel="noopener" class="cta-button">Get in touch →</a>
-        </section>
+        </div>
 
     </main>
 
@@ -412,7 +392,7 @@
     <script>
         document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-        const sections = document.querySelectorAll('#about, #ventures, #projects, #speaking');
+        const sections = document.querySelectorAll('#about, #ventures, #projects, #advisory, #speaking');
         const navLinks = document.querySelectorAll('.nav-links a');
         const hero = document.querySelector('#hero');
 

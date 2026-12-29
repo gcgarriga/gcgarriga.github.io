@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Mono, Menlo, monospace">
+  <rect width="1200" height="675" fill="#E4ECE8"/>
+  <rect x="330" y="98" width="540" height="480" rx="18" fill="#FDFCFA" stroke="#CBD8D2" stroke-width="2"/>
+  <path d="M 330 174 V 116 A 18 18 0 0 1 348 98 H 852 A 18 18 0 0 1 870 116 V 174 Z" fill="#2E5A4E"/>
+  <text x="370" y="146" font-size="26" fill="#FAF9F6">SPEC.md</text>
+  <text x="370" y="243" font-size="24" fill="#8A867D">1.</text>
+  <rect x="414" y="222" width="28" height="28" rx="6" fill="#2E5A4E" stroke="#2E5A4E" stroke-width="2"/>
+  <path d="M 421 236 l 5 6 l 9 -11" fill="none" stroke="#FAF9F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="462" y="229" width="320" height="14" rx="7" fill="#3F3C36"/>
+  <text x="370" y="311" font-size="24" fill="#8A867D">2.</text>
+  <rect x="414" y="290" width="28" height="28" rx="6" fill="#2E5A4E" stroke="#2E5A4E" stroke-width="2"/>
+  <path d="M 421 304 l 5 6 l 9 -11" fill="none" stroke="#FAF9F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="462" y="297" width="380" height="14" rx="7" fill="#3F3C36"/>
+  <text x="370" y="379" font-size="24" fill="#8A867D">3.</text>
+  <rect x="414" y="358" width="28" height="28" rx="6" fill="#2E5A4E" stroke="#2E5A4E" stroke-width="2"/>
+  <path d="M 421 372 l 5 6 l 9 -11" fill="none" stroke="#FAF9F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="462" y="365" width="260" height="14" rx="7" fill="#3F3C36"/>
+  <text x="370" y="447" font-size="24" fill="#8A867D">4.</text>
+  <rect x="414" y="426" width="28" height="28" rx="6" fill="#F1EFE9" stroke="#C9C4B8" stroke-width="2"/>
+  <rect x="462" y="433" width="340" height="14" rx="7" fill="#D3CEC2"/>
+  <text x="370" y="515" font-size="24" fill="#8A867D">5.</text>
+  <rect x="414" y="494" width="28" height="28" rx="6" fill="#F1EFE9" stroke="#C9C4B8" stroke-width="2"/>
+  <rect x="462" y="501" width="300" height="14" rx="7" fill="#D3CEC2"/>
+</svg>
