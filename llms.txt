@@ -29,11 +29,11 @@ learning interpretability, AI developer workflows.
 
 ## Projects
 
-- [KVLens](https://github.com/gcgarriga/KVLens): a from-scratch PyTorch case study of KV-cache eviction strategies on Gemma 4
+- [KVLens](https://github.com/gcgarriga/KVLens): a from-scratch PyTorch study of KV-cache eviction on Gemma 4, showing that caches of equal size can behave very differently depending on which tokens they keep
 - [baremetal-ai-agent](https://github.com/gcgarriga/baremetal-ai-agent): a tiny framework-free AI agent in Python — raw LLM calls, tool use, streaming, trajectories, replay, and evals
 - [repo-radar](https://github.com/gcgarriga/repo-radar): evidence-backed code taste reviews for repositories, as a GitHub Copilot CLI skill and reviewer subagent
 - [gspec](https://github.com/gcgarriga/gspec): a minimal spec-driven development skill for GitHub Copilot CLI
-- [model-cascade-playbook](https://github.com/gcgarriga/model-cascade-playbook): case studies for designing model cascades that route between small and large models on cost, confidence, and evaluation tradeoffs
+- [model-cascade-playbook](https://github.com/gcgarriga/model-cascade-playbook): when routing between small and large models pays off: the break-even math, an offline evaluator, and a study where none of three cheap signals cleared the bar
 - [the-butterfly-effect](https://github.com/gcgarriga/the-butterfly-effect): abstract images generated from the real internals of GPT-2 — weights, attention, activations, loss surface, and embedding geometry
 
 ## Ventures
